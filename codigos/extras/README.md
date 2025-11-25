@@ -13,8 +13,8 @@
 2. exporta las variables de entornos siguiente con la data de tus credenciales de AWS 
     - Nota:sino sabes como ve al apartado crear credenciales o ve el video 
    
-    ``` export AWS_ACCESS_KEY_ID=AKIAYFQTFKR6JA5XDWE7;```
-    ``` export AWS_SECRET_ACCESS_KEY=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;``` 
+    ``` export AWS_ACCESS_KEY_ID=;```
+    ``` export AWS_SECRET_ACCESS_KEY=;``` 
 
  - cambia los valores por los tuyos y copia y pega en tu bash de linux 
 3. ejecuta el comando make init o terraform init
